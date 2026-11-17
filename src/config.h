@@ -1,0 +1,19 @@
+#pragma once
+#include <Arduino.h>
+#define TRANSPORT_TCP 1
+#define TRANSPORT_UDP 2
+#define TRANSPORT_MULTICAST 3
+#ifndef VSCP_TRANSPORT
+#define VSCP_TRANSPORT TRANSPORT_UDP
+#endif
+#define ETH_CS 10
+#define BUTTON_PIN 2
+#define LED_PIN LED_BUILTIN
+#define VSCP_MAX_DATA 8
+#define VSCP_TCP_USER "admin"
+#define VSCP_TCP_PASSWORD "secret"
+#define VSCP_TCP_PORT 9598
+#define VSCP_UDP_PORT 33333
+#define VSCP_MULTICAST_PORT 9598
+#define VSCP_HEARTBEAT_MS 60000UL
+#define VSCP_BLINK_MS 500UL
