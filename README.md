@@ -1,5 +1,7 @@
 # Arduino Uno W5500 VSCP Blinky — constrained reference prototype
 
+**Documentation:** <https://docs.vscp.org/>
+
 **Status: prototype, not a fully MDF-compliant VSCP Blinky device.**
 
 ## Hardware
